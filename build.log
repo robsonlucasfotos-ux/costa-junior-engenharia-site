@@ -1,0 +1,264 @@
+
+> app@0.1.0 build
+> next build
+
+ÔÜá Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\robso\.gemini\antigravity\scratch\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * C:\Users\robso\.gemini\antigravity\scratch\costa-engenharia\app\package-lock.json
+
+Ôû▓ Next.js 16.1.7 (Turbopack)
+
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 14 errors:
+./costa-engenharia/app/app/layout.tsx:4:1
+Module not found: Can't resolve '@/components/Footer'
+  2 | import "./globals.css";
+  3 | import Navbar from "@/components/Navbar";
+> 4 | import Footer from "@/components/Footer";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import WhatsAppFloat from "@/components/WhatsAppFloat";
+  6 |
+  7 | export const metadata: Metadata = {
+
+Import map: aliased to relative './components/Footer' inside of [project]/costa-engenharia/app
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./costa-engenharia/app/app/layout.tsx:3:1
+Module not found: Can't resolve '@/components/Navbar'
+  1 | import type { Metadata } from "next";
+  2 | import "./globals.css";
+> 3 | import Navbar from "@/components/Navbar";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import Footer from "@/components/Footer";
+  5 | import WhatsAppFloat from "@/components/WhatsAppFloat";
+  6 |
+
+Import map: aliased to relative './components/Navbar' inside of [project]/costa-engenharia/app
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./costa-engenharia/app/app/layout.tsx:5:1
+Module not found: Can't resolve '@/components/WhatsAppFloat'
+  3 | import Navbar from "@/components/Navbar";
+  4 | import Footer from "@/components/Footer";
+> 5 | import WhatsAppFloat from "@/components/WhatsAppFloat";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | export const metadata: Metadata = {
+  8 |   title: "Costa Engenharia | Arquitetura e Engenharia Civil",
+
+Import map: aliased to relative './components/WhatsAppFloat' inside of [project]/costa-engenharia/app
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./costa-engenharia/app/app/page.tsx:7:1
+Module not found: Can't resolve '@/components/sections/CtaSection'
+   5 | import ProjectsSection from "@/components/sections/ProjectsSection";
+   6 | import FaqSection from "@/components/sections/FaqSection";
+>  7 | import CtaSection from "@/components/sections/CtaSection";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | export default function HomePage() {
+  10 |   return (
+
+Import map: aliased to relative './components/sections/CtaSection' inside of [project]/costa-engenharia/app
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./costa-engenharia/app/app/projetos/page.tsx:3:1
+Module not found: Can't resolve '@/components/sections/CtaSection'
+  1 | import type { Metadata } from "next";
+  2 | import ProjectsSection from "@/components/sections/ProjectsSection";
+> 3 | import CtaSection from "@/components/sections/CtaSection";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | export const metadata: Metadata = {
+  6 |   title: "Projetos | Costa Engenharia",
+
+Import map: aliased to relative './components/sections/CtaSection' inside of [project]/costa-engenharia/app
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./costa-engenharia/app/app/servicos/page.tsx:3:1
+Module not found: Can't resolve '@/components/sections/CtaSection'
+  1 | import type { Metadata } from "next";
+  2 | import ServicesSection from "@/components/sections/ServicesSection";
+> 3 | import CtaSection from "@/components/sections/CtaSection";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | export const metadata: Metadata = {
+  6 |   title: "Servi├ºos | Costa Engenharia",
+
+Import map: aliased to relative './components/sections/CtaSection' inside of [project]/costa-engenharia/app
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./costa-engenharia/app/app/page.tsx:6:1
+Module not found: Can't resolve '@/components/sections/FaqSection'
+  4 | import ProcessSection from "@/components/sections/ProcessSection";
+  5 | import ProjectsSection from "@/components/sections/ProjectsSection";
+> 6 | import FaqSection from "@/components/sections/FaqSection";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  7 | import CtaSection from "@/components/sections/CtaSection";
+  8 |
+  9 | export default function HomePage() {
+
+Import map: aliased to relative './components/sections/FaqSection' inside of [project]/costa-engenharia/app
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./costa-engenharia/app/app/page.tsx:1:1
+Module not found: Can't resolve '@/components/sections/HeroSection'
+> 1 | import HeroSection from "@/components/sections/HeroSection";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import StatsSection from "@/components/sections/StatsSection";
+  3 | import ServicesSection from "@/components/sections/ServicesSection";
+  4 | import ProcessSection from "@/components/sections/ProcessSection";
+
+Import map: aliased to relative './components/sections/HeroSection' inside of [project]/costa-engenharia/app
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./costa-engenharia/app/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/sections/ProcessSection'
+  2 | import StatsSection from "@/components/sections/StatsSection";
+  3 | import ServicesSection from "@/components/sections/ServicesSection";
+> 4 | import ProcessSection from "@/components/sections/ProcessSection";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  5 | import ProjectsSection from "@/components/sections/ProjectsSection";
+  6 | import FaqSection from "@/components/sections/FaqSection";
+  7 | import CtaSection from "@/components/sections/CtaSection";
+
+Import map: aliased to relative './components/sections/ProcessSection' inside of [project]/costa-engenharia/app
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./costa-engenharia/app/app/page.tsx:5:1
+Module not found: Can't resolve '@/components/sections/ProjectsSection'
+  3 | import ServicesSection from "@/components/sections/ServicesSection";
+  4 | import ProcessSection from "@/components/sections/ProcessSection";
+> 5 | import ProjectsSection from "@/components/sections/ProjectsSection";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import FaqSection from "@/components/sections/FaqSection";
+  7 | import CtaSection from "@/components/sections/CtaSection";
+  8 |
+
+Import map: aliased to relative './components/sections/ProjectsSection' inside of [project]/costa-engenharia/app
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./costa-engenharia/app/app/projetos/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/ProjectsSection'
+  1 | import type { Metadata } from "next";
+> 2 | import ProjectsSection from "@/components/sections/ProjectsSection";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import CtaSection from "@/components/sections/CtaSection";
+  4 |
+  5 | export const metadata: Metadata = {
+
+Import map: aliased to relative './components/sections/ProjectsSection' inside of [project]/costa-engenharia/app
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./costa-engenharia/app/app/page.tsx:3:1
+Module not found: Can't resolve '@/components/sections/ServicesSection'
+  1 | import HeroSection from "@/components/sections/HeroSection";
+  2 | import StatsSection from "@/components/sections/StatsSection";
+> 3 | import ServicesSection from "@/components/sections/ServicesSection";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import ProcessSection from "@/components/sections/ProcessSection";
+  5 | import ProjectsSection from "@/components/sections/ProjectsSection";
+  6 | import FaqSection from "@/components/sections/FaqSection";
+
+Import map: aliased to relative './components/sections/ServicesSection' inside of [project]/costa-engenharia/app
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./costa-engenharia/app/app/servicos/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/ServicesSection'
+  1 | import type { Metadata } from "next";
+> 2 | import ServicesSection from "@/components/sections/ServicesSection";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import CtaSection from "@/components/sections/CtaSection";
+  4 |
+  5 | export const metadata: Metadata = {
+
+Import map: aliased to relative './components/sections/ServicesSection' inside of [project]/costa-engenharia/app
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+./costa-engenharia/app/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/StatsSection'
+  1 | import HeroSection from "@/components/sections/HeroSection";
+> 2 | import StatsSection from "@/components/sections/StatsSection";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import ServicesSection from "@/components/sections/ServicesSection";
+  4 | import ProcessSection from "@/components/sections/ProcessSection";
+  5 | import ProjectsSection from "@/components/sections/ProjectsSection";
+
+Import map: aliased to relative './components/sections/StatsSection' inside of [project]/costa-engenharia/app
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (./costa-engenharia/app/app/layout.tsx:4:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./costa-engenharia/app/app/layout.tsx:3:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./costa-engenharia/app/app/layout.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./costa-engenharia/app/app/page.tsx:7:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./costa-engenharia/app/app/projetos/page.tsx:3:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./costa-engenharia/app/app/servicos/page.tsx:3:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./costa-engenharia/app/app/page.tsx:6:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./costa-engenharia/app/app/page.tsx:1:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./costa-engenharia/app/app/page.tsx:4:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./costa-engenharia/app/app/page.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./costa-engenharia/app/app/projetos/page.tsx:2:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./costa-engenharia/app/app/page.tsx:3:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./costa-engenharia/app/app/servicos/page.tsx:2:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (./costa-engenharia/app/app/page.tsx:2:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
