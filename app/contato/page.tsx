@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Phone, Mail, MapPin, Send } from "lucide-react";
-import type { Metadata } from "next";
+import { buildWhatsAppUrl, siteContact } from "@/lib/contact";
 
 type FormData = {
   nome: string;
@@ -81,9 +81,9 @@ export default function ContatoPage() {
               </h2>
 
               {[
-                { Icon: Phone, label: "Telefone / WhatsApp", value: "+55 (00) 00000-0000", href: "tel:+5500000000000" },
-                { Icon: Mail, label: "E-mail", value: "contato@costaengenharia.com.br", href: "mailto:contato@costaengenharia.com.br" },
-                { Icon: MapPin, label: "Localização", value: "Cidade, Estado — Brasil", href: "#" },
+                { Icon: Phone, label: "Telefone / WhatsApp", value: siteContact.displayPhone, href: siteContact.phoneHref },
+                { Icon: Mail, label: "E-mail", value: siteContact.email, href: `mailto:${siteContact.email}` },
+                { Icon: MapPin, label: "Localização", value: siteContact.location, href: "#" },
               ].map(({ Icon, label, value, href }) => (
                 <a
                   key={label}
@@ -129,7 +129,7 @@ export default function ContatoPage() {
 
               {/* WhatsApp CTA */}
               <a
-                href="https://wa.me/5500000000000?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
+                href={buildWhatsAppUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-cta"

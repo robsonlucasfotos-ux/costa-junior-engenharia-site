@@ -1,5 +1,8 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Phone, Mail, MapPin, Instagram, Facebook, Linkedin } from "lucide-react";
+import { siteBrand } from "@/lib/brand";
+import { buildWhatsAppUrl, siteContact } from "@/lib/contact";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -15,32 +18,28 @@ export default function Footer() {
         }}>
           {/* Brand */}
           <div>
-            <div style={{ display: "flex", alignItems: "center", gap: "0.625rem", marginBottom: "1rem" }}>
+            <div style={{ marginBottom: "1.25rem" }}>
               <div style={{
-                width: "36px",
-                height: "36px",
-                background: "var(--color-petrol)",
-                borderRadius: "4px",
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                flexShrink: 0,
+                position: "relative",
+                width: "220px",
+                height: "140px",
+                maxWidth: "100%",
+                background: "rgba(255,255,255,0.96)",
+                borderRadius: "24px",
+                boxShadow: "0 18px 40px rgba(0,0,0,0.18)",
+                overflow: "hidden",
               }}>
-                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                  <rect x="2" y="14" width="4" height="4" fill="white" />
-                  <rect x="8" y="8" width="4" height="10" fill="white" opacity="0.7" />
-                  <rect x="14" y="2" width="4" height="16" fill="var(--color-gold)" />
-                </svg>
-              </div>
-              <div>
-                <div style={{ fontFamily: "var(--font-heading)", fontWeight: 700, fontSize: "1.125rem", color: "white", lineHeight: 1 }}>Costa Engenharia</div>
-                <div style={{ fontFamily: "var(--font-body)", fontWeight: 400, fontSize: "0.625rem", letterSpacing: "0.14em", textTransform: "uppercase", color: "rgba(255,255,255,0.5)" }}>
-                  Arquitetura & Engenharia Civil
-                </div>
+                <Image
+                  src={siteBrand.logoSrc}
+                  alt={siteBrand.name}
+                  fill
+                  sizes="220px"
+                  style={{ objectFit: "contain", padding: "0.8rem 0.9rem" }}
+                />
               </div>
             </div>
             <p style={{ fontSize: "0.875rem", lineHeight: "1.7", color: "rgba(255,255,255,0.6)", marginBottom: "1.5rem" }}>
-              Excelência técnica e visual para seus projetos de arquitetura e engenharia civil. Do projeto à entrega, com precisão e confiança.
+              {siteBrand.name} integra visão arquitetônica e rigor técnico para conduzir projetos do conceito à obra com precisão, clareza e confiança.
             </p>
             <div style={{ display: "flex", gap: "0.75rem" }}>
               {[
@@ -122,9 +121,9 @@ export default function Footer() {
             </h3>
             <div style={{ display: "flex", flexDirection: "column", gap: "0.875rem" }}>
               {[
-                { Icon: Phone, text: "+55 (00) 00000-0000", href: "tel:+5500000000000" },
-                { Icon: Mail, text: "contato@costaengenharia.com.br", href: "mailto:contato@costaengenharia.com.br" },
-                { Icon: MapPin, text: "Cidade, Estado — Brasil", href: "#" },
+                { Icon: Phone, text: siteContact.displayPhone, href: siteContact.phoneHref },
+                { Icon: Mail, text: siteContact.email, href: `mailto:${siteContact.email}` },
+                { Icon: MapPin, text: siteContact.location, href: "#" },
               ].map(({ Icon, text, href }) => (
                 <a
                   key={text}
@@ -147,7 +146,7 @@ export default function Footer() {
             </div>
 
             <a
-              href="https://wa.me/5500000000000"
+              href={buildWhatsAppUrl()}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-cta"
@@ -174,7 +173,7 @@ export default function Footer() {
           fontSize: "0.8125rem",
           color: "rgba(255,255,255,0.4)",
         }}>
-          <span>© {year} Costa Engenharia. Todos os direitos reservados.</span>
+          <span>© {year} {siteBrand.name}. Todos os direitos reservados.</span>
           <div style={{ display: "flex", gap: "1.25rem", flexWrap: "wrap" }}>
             <Link href="/politica-de-privacidade" style={{ color: "inherit", transition: "color 200ms ease", cursor: "pointer" }} className="footer-link">
               Política de Privacidade

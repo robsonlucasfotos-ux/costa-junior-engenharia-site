@@ -3,17 +3,17 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
+import { siteBrand } from "@/lib/brand";
 
 export const metadata: Metadata = {
-  title: "Costa Engenharia | Arquitetura e Engenharia Civil",
-  description:
-    "Especialistas em projetos arquitetônicos, engenharia civil, cálculo estrutural e gestão de obras. Solicite um orçamento gratuito.",
+  title: siteBrand.name,
+  description: siteBrand.seoDescription,
   keywords:
-    "arquitetura, engenharia civil, projetos, cálculo estrutural, obras, orçamento",
+    "arquitetura, engenharia civil, engenharia e arquitetura, projetos, cálculo estrutural, obras, orçamento",
   openGraph: {
-    title: "Costa Engenharia | Arquitetura e Engenharia Civil",
-    description:
-      "Especialistas em projetos arquitetônicos, engenharia civil, cálculo estrutural e gestão de obras.",
+    title: siteBrand.name,
+    description: siteBrand.seoDescription,
+    siteName: siteBrand.name,
     type: "website",
     locale: "pt_BR",
   },

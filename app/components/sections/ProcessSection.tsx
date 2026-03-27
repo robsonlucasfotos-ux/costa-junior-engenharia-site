@@ -1,5 +1,8 @@
 "use client";
 
+import { motion } from "framer-motion";
+import { buildWhatsAppUrl } from "@/lib/contact";
+
 const steps = [
   {
     number: "01",
@@ -26,8 +29,6 @@ const steps = [
     color: "var(--color-gold-light)",
   },
 ];
-
-import { motion } from "framer-motion";
 
 export default function ProcessSection() {
   return (
@@ -79,7 +80,7 @@ export default function ProcessSection() {
               Um processo claro, transparente e orientado ao resultado. Sem surpresas, sem burocracia desnecessária.
             </p>
             <a
-              href="https://wa.me/5500000000000?text=Ol%C3%A1%2C%20gostaria%20de%20iniciar%20uma%20consulta."
+              href={buildWhatsAppUrl("Olá, gostaria de iniciar uma consulta gratuita.")}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary"
@@ -174,7 +175,7 @@ export default function ProcessSection() {
 
             <div className="show-mobile" style={{ marginTop: "2rem" }}>
               <a
-                href="https://wa.me/5500000000000"
+                href={buildWhatsAppUrl("Olá, gostaria de iniciar uma consulta gratuita.")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary"

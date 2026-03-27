@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
+import { buildWhatsAppUrl } from "@/lib/contact";
 
 export default function HeroSection() {
   return (
@@ -124,7 +125,7 @@ export default function HeroSection() {
             style={{ display: "flex", flexWrap: "wrap", gap: "1rem", marginBottom: "3rem" }}
           >
             <a
-              href="https://wa.me/5500000000000?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
+              href={buildWhatsAppUrl()}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-cta"

@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
+import { siteBrand } from "@/lib/brand";
+import { buildWhatsAppUrl } from "@/lib/contact";
 
 export const metadata: Metadata = {
-  title: "Quem Somos | Costa Engenharia",
-  description: "Conheça a Costa Engenharia — equipe de arquitetos e engenheiros civis comprometidos com a excelência técnica e a satisfação dos clientes.",
+  title: `Quem Somos | ${siteBrand.shortName}`,
+  description: `Conheça a ${siteBrand.name} — equipe comprometida com excelência técnica, clareza no atendimento e qualidade de entrega.`,
 };
 
 const values = [
@@ -50,7 +52,7 @@ export default function QuemSomosPage() {
             Construindo com precisão e propósito desde o início.
           </h1>
           <p style={{ color: "rgba(255,255,255,0.7)", fontSize: "1.0625rem", maxWidth: "560px", lineHeight: 1.7 }}>
-            A Costa Engenharia é uma empresa especializada em Arquitetura e Engenharia Civil, oferecendo soluções técnicas completas para projetos residenciais, comerciais e industriais.
+            A {siteBrand.name} atua com soluções completas para projetos residenciais, comerciais e industriais, unindo visão arquitetônica, engenharia civil e acompanhamento técnico.
           </p>
         </div>
       </section>
@@ -163,7 +165,7 @@ export default function QuemSomosPage() {
             Entre em contato e receba um orçamento gratuito e sem compromisso.
           </p>
           <a
-            href="https://wa.me/5500000000000"
+            href={buildWhatsAppUrl()}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-cta"

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import ServicesSection from "@/components/sections/ServicesSection";
 import CtaSection from "@/components/sections/CtaSection";
+import { siteBrand } from "@/lib/brand";
 
 export const metadata: Metadata = {
-  title: "Serviços | Costa Engenharia",
-  description: "Conheça todos os serviços da Costa Engenharia: projetos arquitetônicos, cálculo estrutural, gestão de obras, laudos técnicos e muito mais.",
+  title: `Serviços | ${siteBrand.shortName}`,
+  description: `Conheça os serviços da ${siteBrand.name}: projetos arquitetônicos, cálculo estrutural, gestão de obras, laudos técnicos e muito mais.`,
 };
 
 export default function ServicosPage() {

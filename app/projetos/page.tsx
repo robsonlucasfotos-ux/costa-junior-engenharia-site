@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import ProjectsSection from "@/components/sections/ProjectsSection";
 import CtaSection from "@/components/sections/CtaSection";
+import { siteBrand } from "@/lib/brand";
 
 export const metadata: Metadata = {
-  title: "Projetos | Costa Engenharia",
-  description: "Portfólio de projetos da Costa Engenharia: residências, edifícios comerciais, condomínios e infraestrutura urbana.",
+  title: `Projetos | ${siteBrand.shortName}`,
+  description: `Portfólio de projetos da ${siteBrand.name}: residências, edifícios comerciais, condomínios e infraestrutura urbana.`,
 };
 
 export default function ProjetosPage() {

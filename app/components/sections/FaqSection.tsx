@@ -3,6 +3,8 @@
 import { useState } from "react";
 import { Plus, Minus } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import { siteBrand } from "@/lib/brand";
+import { buildWhatsAppUrl } from "@/lib/contact";
 
 const faqs = [
   {
@@ -158,7 +160,7 @@ export default function FaqSection() {
             Tem outras dúvidas? Fale conosco diretamente.
           </p>
           <a
-            href="https://wa.me/5500000000000"
+            href={buildWhatsAppUrl(`Olá, tenho uma dúvida sobre os serviços da ${siteBrand.name}.`)}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary"

@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { siteBrand } from "@/lib/brand";
 
 export const metadata: Metadata = {
-  title: "Política de Privacidade | Costa Engenharia",
-  description: "Saiba como a Costa Engenharia coleta, usa e protege seus dados pessoais.",
+  title: `Política de Privacidade | ${siteBrand.shortName}`,
+  description: `Saiba como a ${siteBrand.name} coleta, usa e protege seus dados pessoais.`,
 };
 
 export default function PoliticaPrivacidadePage() {
@@ -23,7 +24,7 @@ export default function PoliticaPrivacidadePage() {
         <div className="container" style={{ maxWidth: "760px" }}>
           <div style={{ fontSize: "0.9375rem", color: "var(--color-dark-gray)", lineHeight: 1.8 }}>
             <h2 style={{ fontFamily: "var(--font-heading)", fontWeight: 600, fontSize: "1.375rem", color: "var(--color-graphite)", marginBottom: "1rem", marginTop: "2rem" }}>1. Introdução</h2>
-            <p>A Costa Engenharia (&quot;nós&quot;, &quot;nosso&quot;) está comprometida com a proteção dos seus dados pessoais. Esta Política de Privacidade explica como coletamos, usamos e protegemos as informações fornecidas ao acessar nosso site ou ao solicitar nossos serviços.</p>
+            <p>A {siteBrand.name} (&quot;nós&quot;, &quot;nosso&quot;) está comprometida com a proteção dos seus dados pessoais. Esta Política de Privacidade explica como coletamos, usamos e protegemos as informações fornecidas ao acessar nosso site ou ao solicitar nossos serviços.</p>
 
             <h2 style={{ fontFamily: "var(--font-heading)", fontWeight: 600, fontSize: "1.375rem", color: "var(--color-graphite)", marginBottom: "1rem", marginTop: "2rem" }}>2. Dados Coletados</h2>
             <p>Podemos coletar os seguintes dados:</p>
